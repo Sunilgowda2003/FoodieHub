@@ -169,11 +169,11 @@ FoodieHub/
 
 ### 🏠 Home and About
 
-\<table>   \<tr>     \<th width="50%">Home Page\</th>     \<th width="50%">About Section\</th>   \</tr>   \<tr>     \<td>\<img src="screenshots/home.png" alt="FoodieHub Home Page" width="100%">\</td>     \<td>\<img src="screenshots/about.png" alt="FoodieHub About Section" width="100%">\</td>   \</tr> \</table>
+\<table>   \<tr>     \<th width="50%">Home Page\</th>     \<th width="50%">About Section\</th>   \</tr>   \<tr>     \<td>\<img src="screenshots/Home.png" alt="FoodieHub Home Page" width="100%">\</td>     \<td>\<img src="screenshots/About.png" alt="FoodieHub About Section" width="100%">\</td>   \</tr> \</table>
 
 ### 🍔 Menu and Shopping Cart
 
-\<table>   \<tr>     \<th width="50%">Food Menu\</th>     \<th width="50%">Shopping Cart\</th>   \</tr>   \<tr>     \<td>\<img src="screenshots/menu.png" alt="FoodieHub Menu" width="100%">\</td>     \<td>\<img src="screenshots/cart.png" alt="FoodieHub Shopping Cart" width="100%">\</td>   \</tr> \</table>
+\<table>   \<tr>     \<th width="50%">Food Menu\</th>     \<th width="50%">Shopping Cart\</th>   \</tr>   \<tr>     \<td>\<img src="screenshots/Menu.png" alt="FoodieHub Menu" width="100%">\</td>     \<td>\<img src="screenshots/Cart.png" alt="FoodieHub Shopping Cart" width="100%">\</td>   \</tr> \</table>
 
 ### 🖼️ Gallery and Customer Reviews
 
@@ -183,8 +183,8 @@ FoodieHub/
 &#x20;   \<th width="50%">Customer Reviews\</th>
 &#x20; \</tr>
 &#x20; \<tr>
-&#x20;   \<td>\<img src="screenshots/gallery.png" alt="FoodieHub Gallery" width="100%">\</td>
-&#x20;   \<td>\<img src="screenshots/reviews.png" alt="FoodieHub Customer Reviews" width="100%">\</td>
+&#x20;   \<td>\<img src="screenshots/Gallery.png" alt="FoodieHub Gallery" width="100%">\</td>
+&#x20;   \<td>\<img src="screenshots/Review.png" alt="FoodieHub Customer Reviews" width="100%">\</td>
 &#x20; \</tr>
 \</table>
 
@@ -195,7 +195,7 @@ FoodieHub/
 &#x20;   \<th width="100%">Contact Section\</th>
 &#x20; \</tr>
 &#x20; \<tr>
-&#x20;   \<td>\<img src="screenshots/contact.png" alt="FoodieHub Contact Section" width="100%">\</td>
+&#x20;   \<td>\<img src="screenshots/Contact.png" alt="FoodieHub Contact Section" width="100%">\</td>
 &#x20; \</tr>
 \</table>
 
