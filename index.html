@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover delicious food, explore our menu, and enjoy a premium dining experience with FoodieHub.">
+    <meta name="keywords" content="FoodieHub, restaurant, food, online food ordering, reservation">
+    <meta name="author" content="FoodieHub">
+    <meta name="theme-color" content="#e85d04">
+
+    <meta property="og:title" content="FoodieHub | Premium Restaurant Experience">
+    <meta property="og:description" content="Discover delicious food and enjoy a premium dining experience.">
+    <meta property="og:type" content="website">
+
+    <title>FoodieHub | Premium Restaurant Experience</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container" aria-label="Main navigation">
+
+            <a href="#home" class="logo">Foodie<span>Hub.</span></a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links"
+            >
+                ☰
+            </button>
+
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#testimonials">Reviews</a>
+                <a href="#reservation">Reservation</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+                <button
+                    class="cart-button"
+                    id="cart-button"
+                    type="button"
+                    aria-label="View shopping cart"
+                >
+                    🛒 <span id="cart-count">0</span>
+                </button>
+
+                <a href="#menu" class="btn nav-cta">Order Now</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content container">
+                <span class="hero-tag">Welcome to FoodieHub</span>
+
+                <h1>Delicious Food.<br>Wonderful Moments.</h1>
+
+                <p>
+                    Experience amazing flavours, freshly prepared meals,
+                    and unforgettable dining moments.
+                </p>
+
+                <a href="#menu" class="btn">Explore Our Menu</a>
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section class="about section-padding" id="about">
+            <div class="container about-container">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900"
+                        alt="Beautifully presented restaurant dining table"
+                        loading="lazy"
+                        decoding="async"
+                    >
+                </div>
+
+                <div class="about-content">
+                    <span class="section-tag">About FoodieHub</span>
+
+                    <h2>Good Food Brings People Together</h2>
+
+                    <p>
+                        At FoodieHub, we believe every meal should be
+                        a memorable experience. Our menu brings together
+                        delicious flavours, quality ingredients, and
+                        carefully prepared dishes.
+                    </p>
+
+                    <p>
+                        Whether you are enjoying a meal with friends,
+                        celebrating a special moment, or simply satisfying
+                        your cravings, we are here to make it special.
+                    </p>
+
+                    <a href="#contact" class="btn">Know More</a>
+                </div>
+
+            </div>
+        </section>
+
+
+    
+<!-- MENU -->
+<section class="menu section-padding" id="menu">
+    <div class="container">
+
+        <div class="section-heading">
+            <span class="section-tag">Our Menu</span>
+            <h2>Explore Our Delicious Food</h2>
+            <p>Fresh flavours and delicious choices for every craving.</p>
+        </div>
+
+        <div class="menu-tools">
+
+            <div class="filter-buttons" aria-label="Filter food by category">
+                <button class="filter-btn active" type="button" data-category="all">All</button>
+                <button class="filter-btn" type="button" data-category="burger">Burgers</button>
+                <button class="filter-btn" type="button" data-category="pizza">Pizza</button>
+                <button class="filter-btn" type="button" data-category="salad">Salads</button>
+                <button class="filter-btn" type="button" data-category="indian">Indian</button>
+                <button class="filter-btn" type="button" data-category="dessert">Desserts</button>
+                <button class="filter-btn" type="button" data-category="drinks">Drinks</button>
+            </div>
+
+            <label class="search-label" for="food-search">Search food</label>
+
+            <input
+                type="search"
+                id="food-search"
+                class="food-search"
+                placeholder="Search your favourite food..."
+            >
+
+<select id="food-sort" class="food-search" aria-label="Sort food by price">
+    <option value="default">Sort By: Default</option>
+    <option value="low-high">Price: Low to High</option>
+    <option value="high-low">Price: High to Low</option>
+</select>
+
+
+        </div>
+
+        <div class="menu-counter">
+    <p>Showing <strong id="menu-count">15</strong> delicious items</p>
+</div>
+        <div class="menu-container">
+
+            <!-- BURGERS -->
+
+            <article class="food-card" data-category="burger">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700"
+                     alt="Classic burger" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Burger</span>
+                    <h3>Classic Burger</h3>
+                    <p>A juicy burger prepared with fresh vegetables and delicious sauce.</p>
+                    <div class="food-rating">
+    <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.8</span>
+    <span class="rating-reviews">(120 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹199</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="burger" data-name="Classic Burger" data-price="199">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="burger">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=700"
+                     alt="Double cheese burger" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Burger</span>
+                    <h3>Double Cheese Burger</h3>
+                    <p>Double-layered burger with melted cheese and fresh toppings.</p>
+                      <div class="food-rating">
+    <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.2</span>
+    <span class="rating-reviews">(200 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹299</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="double-burger" data-name="Double Cheese Burger" data-price="299">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="burger">
+                <img src="https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=700"
+                     alt="Crispy chicken burger" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Burger</span>
+                    <h3>Chicken Burger</h3>
+                    <p>Crispy chicken patty with fresh lettuce and special sauce.</p>
+                      <div class="food-rating">
+    <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.7</span>
+    <span class="rating-reviews">(140 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹249</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="chicken-burger" data-name="Chicken Burger" data-price="249">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- PIZZA -->
+
+            <article class="food-card" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=700"
+                     alt="Cheese pizza" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Pizza</span>
+                    <h3>Cheese Pizza</h3>
+                    <p>Delicious pizza topped with melted cheese and fresh ingredients.</p>
+                      <div class="food-rating">
+    <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.8</span>
+    <span class="rating-reviews">(120 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹299</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="pizza" data-name="Cheese Pizza" data-price="299">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=700"
+                     alt="Margherita pizza" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Pizza</span>
+                    <h3>Margherita Pizza</h3>
+                    <p>Classic Italian pizza with mozzarella cheese and fresh basil.</p>
+                      <div class="food-rating">
+   <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.5</span>
+    <span class="rating-reviews">(110 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹249</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="margherita-pizza" data-name="Margherita Pizza" data-price="249">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700"
+                     alt="Pepperoni pizza" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Pizza</span>
+                    <h3>Pepperoni Pizza</h3>
+                    <p>Loaded pizza with cheese and delicious pepperoni toppings.</p>
+                      <div class="food-rating">
+   <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.7</span>
+    <span class="rating-reviews">(250 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹349</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="pepperoni-pizza" data-name="Pepperoni Pizza" data-price="349">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- SALADS -->
+
+            <article class="food-card" data-category="salad">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700"
+                     alt="Fresh vegetable salad" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Salad</span>
+                    <h3>Fresh Salad</h3>
+                    <p>A refreshing combination of fresh vegetables and healthy ingredients.</p>
+                      <div class="food-rating">
+    <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.5</span>
+    <span class="rating-reviews">(120 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹149</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="salad" data-name="Fresh Salad" data-price="149">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="salad">
+                <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=700"
+                     alt="Greek vegetable salad" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Salad</span>
+                    <h3>Greek Salad</h3>
+                    <p>Fresh vegetables with olives, cucumber and a delicious dressing.</p>
+                      <div class="food-rating">
+   <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.8</span>
+    <span class="rating-reviews">(130 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹219</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="greek-salad" data-name="Greek Salad" data-price="219">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="salad">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700"
+                     alt="Healthy Caesar salad" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Salad</span>
+                    <h3>Caesar Salad</h3>
+                    <p>A tasty salad with crisp greens and creamy Caesar dressing.</p>
+                      <div class="food-rating">
+   <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.4</span>
+    <span class="rating-reviews">(180 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹199</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="caesar-salad" data-name="Caesar Salad" data-price="199">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- INDIAN FOOD -->
+
+            <article class="food-card" data-category="indian">
+                <img src="https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=700"
+     alt="Delicious chicken biryani" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Indian</span>
+                    <h3>Chicken Biryani</h3>
+                    <p>Aromatic rice cooked with spices and delicious chicken.</p>
+                      <div class="food-rating">
+ <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.8</span>
+    <span class="rating-reviews">(240 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹279</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="chicken-biryani" data-name="Chicken Biryani" data-price="279">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="indian">
+                <img src="https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=700"
+                     alt="Indian paneer curry" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Indian</span>
+                    <h3>Paneer Tikka</h3>
+                    <p>Soft paneer pieces marinated with Indian spices and herbs.</p>
+                      <div class="food-rating">
+    <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.8</span>
+    <span class="rating-reviews">(120 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹229</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="paneer-tikka" data-name="Paneer Tikka" data-price="229">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- DESSERTS -->
+
+            <article class="food-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700"
+                     alt="Chocolate brownie dessert" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Dessert</span>
+                    <h3>Chocolate Brownie</h3>
+                    <p>Rich chocolate brownie with a soft and delicious centre.</p>
+                      <div class="food-rating">
+<span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.4</span>
+    <span class="rating-reviews">(150 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹149</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="chocolate-brownie" data-name="Chocolate Brownie" data-price="149">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=700"
+                     alt="Strawberry cheesecake" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Dessert</span>
+                    <h3>Strawberry Cheesecake</h3>
+                    <p>Creamy cheesecake topped with sweet strawberry sauce.</p>
+                      <div class="food-rating">
+  <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.8</span>
+    <span class="rating-reviews">(190 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹179</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="strawberry-cheesecake" data-name="Strawberry Cheesecake" data-price="179">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+
+            <!-- DRINKS -->
+
+            <article class="food-card" data-category="drinks">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=700"
+                     alt="Cold coffee drink" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Drinks</span>
+                    <h3>Cold Coffee</h3>
+                    <p>Chilled coffee blended with milk for a refreshing taste.</p>
+                      <div class="food-rating">
+   <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.8</span>
+    <span class="rating-reviews">(145 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹129</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="cold-coffee" data-name="Cold Coffee" data-price="129">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="food-card" data-category="drinks">
+                <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=700"
+                     alt="Mango milkshake" loading="lazy" decoding="async">
+
+                <div class="food-card-content">
+                    <span class="food-category">Drinks</span>
+                    <h3>Mango Milkshake</h3>
+                    <p>A refreshing mango milkshake prepared with creamy milk.</p>
+                      <div class="food-rating">
+  <span class="stars" aria-hidden="true"></span>
+    <span class="rating-value">4.8</span>
+    <span class="rating-reviews">(135 reviews)</span>
+</div>
+
+                    <div class="food-card-bottom">
+                        <strong>₹139</strong>
+                        <button class="btn order-btn" type="button"
+                            data-id="mango-milkshake" data-name="Mango Milkshake" data-price="139">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+
+
+        <!-- SHOPPING CART -->
+        <section class="cart-section section-padding" id="cart">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Your Selection</span>
+                    <h2>Your Shopping Cart</h2>
+                    <p>Review your selected food items.</p>
+                </div>
+
+                <div class="cart-container">
+
+                    <div class="cart-items" id="cart-items">
+                        <p class="empty-cart">
+                            Your cart is empty. Add something delicious!
+                        </p>
+                    </div>
+
+                    <div class="cart-summary">
+                        <h3>Order Summary</h3>
+
+                        <p>
+                            Total Items:
+                            <strong id="total-items">0</strong>
+                        </p>
+
+                        <p>
+                            Total Price:
+                            <strong id="cart-total">₹0.00</strong>
+                        </p>
+
+                        <button class="btn checkout-btn" id="checkout-btn" type="button">
+                            Proceed to Checkout
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="gallery section-padding" id="gallery">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Food Gallery</span>
+                    <h2>A Taste of FoodieHub</h2>
+                    <p>Take a look at some delicious moments.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700" alt="Healthy food bowl" loading="lazy" decoding="async">
+                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=700" alt="Fresh vegetable salad" loading="lazy" decoding="async">
+                    <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=700" alt="Delicious prepared meal" loading="lazy" decoding="async">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=700" alt="Healthy food selection" loading="lazy" decoding="async">
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- TESTIMONIALS -->
+        <section class="testimonials section-padding" id="testimonials">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Customer Reviews</span>
+                    <h2>What Our Customers Say</h2>
+                    <p>We love hearing from our customers.</p>
+                </div>
+
+                <div class="testimonial-grid">
+
+                    <article class="testimonial-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>"Amazing food and a wonderful experience. I will definitely visit again!"</p>
+                        <h3>Rahul</h3>
+                        <span>Happy Customer</span>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>"The food was fresh, delicious, and beautifully presented."</p>
+                        <h3>Priya</h3>
+                        <span>Happy Customer</span>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        <p>"A great place to enjoy delicious food with friends and family."</p>
+                        <h3>Arjun</h3>
+                        <span>Happy Customer</span>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="contact section-padding" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2>Contact FoodieHub</h2>
+                    <p>Have a question? Send us a message.</p>
+                </div>
+
+                <div class="contact-container">
+
+                    <div class="contact-details">
+                        <h3>Let's Connect</h3>
+                        <p>We would love to hear from you.</p>
+
+                        <div class="contact-info">
+                            <span>📍</span>
+                            <div>
+                                <h4>Address</h4>
+                                <p>Bengaluru, Karnataka, India</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info">
+                            <span>📞</span>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 9876543210</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info">
+                            <span>✉️</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@foodiehub.com</p>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <h3>Send a Message</h3>
+
+                        <div class="form-group">
+                            <label for="contact-name">Full Name</label>
+                            <input type="text" id="contact-name" placeholder="Enter your name" minlength="3" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email Address</label>
+                            <input type="email" id="contact-email" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" placeholder="10-digit phone number" pattern="[0-9]{10}" maxlength="10" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" rows="5" placeholder="Write your message..." minlength="10" required></textarea>
+                        </div>
+
+                        <button class="btn" type="submit">Send Message</button>
+
+                        <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- RESERVATION -->
+        <section class="reservation section-padding" id="reservation">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="section-tag">Book a Table</span>
+                    <h2>Make a Reservation</h2>
+                    <p>Plan your next dining experience with us.</p>
+                </div>
+
+                <form class="reservation-form" id="reservation-form" novalidate>
+
+                    <div class="form-group">
+                        <label for="reservation-name">Full Name</label>
+                        <input type="text" id="reservation-name" placeholder="Enter your name" minlength="3" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservation-email">Email Address</label>
+                        <input type="email" id="reservation-email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservation-phone">Phone Number</label>
+                        <input type="tel" id="reservation-phone" placeholder="10-digit phone number" pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservation-date">Reservation Date</label>
+                        <input type="date" id="reservation-date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservation-time">Reservation Time</label>
+                        <input type="time" id="reservation-time" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservation-guests">Number of Guests</label>
+                        <select id="reservation-guests" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Guest</option>
+                            <option value="2">2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5">5 Guests</option>
+                            <option value="6">6 Guests</option>
+                        </select>
+                    </div>
+
+                    <button class="btn" type="submit">Book a Table</button>
+
+                    <p id="reservation-status" class="form-status" role="status" aria-live="polite"></p>
+
+                </form>
+            </div>
+        </section>
+
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter section-padding" id="newsletter">
+            <div class="container newsletter-container">
+
+                <div>
+                    <span class="section-tag">Stay Updated</span>
+                    <h2>Subscribe to Our Newsletter</h2>
+                    <p>Get updates and the latest news from FoodieHub.</p>
+                </div>
+
+                <form class="newsletter-form" id="newsletter-form" novalidate>
+                    <label for="newsletter-email">Email Address</label>
+
+                    <div class="newsletter-input-group">
+                        <input
+                            type="email"
+                            id="newsletter-email"
+                            placeholder="Enter your email address"
+                            required
+                        >
+
+                        <button class="btn" type="submit">Subscribe</button>
+                    </div>
+
+                    <p id="newsletter-status" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">Foodie<span>Hub.</span></a>
+
+            <p>Delicious food. Wonderful moments.</p>
+
+            <p class="copyright">
+                &copy; <span id="current-year"></span> FoodieHub. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- FLOATING BUTTONS -->
+    <button
+        class="theme-toggle"
+        id="theme-toggle"
+        type="button"
+        aria-label="Enable dark mode"
+        title="Toggle dark mode"
+    >
+        🌙
+    </button>
+
+    <button
+        class="back-to-top"
+        id="back-to-top"
+        type="button"
+        aria-label="Back to top"
+        title="Back to top"
+    >
+        ↑
+    </button>
+
+</body>
+</html>
