@@ -1,13 +1,8 @@
 
-/* =========================================
-   FOODIEHUB - COMPLETE JAVASCRIPT
-   Updated Version with Food Sorting
-========================================= */
+/* 
 
-
-/* =========================================
    1. HELPER FUNCTIONS
-========================================= */
+ */
 
 function getElement(id) {
     return document.getElementById(id);
@@ -39,9 +34,9 @@ function setFormStatus(element, message, type) {
 }
 
 
-/* =========================================
+/*
    TOAST NOTIFICATION SYSTEM
-========================================= */
+ */
 
 function showToast(message, type = "success") {
 
@@ -76,9 +71,9 @@ function showToast(message, type = "success") {
 }
 
 
-/* =========================================
+/* 
    2. MOBILE NAVIGATION
-========================================= */
+ */
 
 const menuToggle = getElement("menu-toggle");
 const navLinks = getElement("nav-links");
@@ -148,9 +143,9 @@ if (menuToggle && navLinks) {
 }
 
 
-/* =========================================
+/* 
    3. SHOPPING CART ELEMENTS
-========================================= */
+ */
 
 const cartButtons = document.querySelectorAll(".order-btn");
 
@@ -165,9 +160,9 @@ const cartButton = getElement("cart-button");
 let cart = [];
 
 
-/* =========================================
+/* 
    4. LOAD SAVED CART
-========================================= */
+ */
 
 try {
 
@@ -234,9 +229,9 @@ function saveCart() {
 }
 
 
-/* =========================================
+/* 
    6. ADD PRODUCTS TO CART
-========================================= */
+ */
 
 cartButtons.forEach(function (button) {
 
@@ -296,9 +291,9 @@ cartButtons.forEach(function (button) {
 });
 
 
-/* =========================================
+/* 
    7. DISPLAY CART PRODUCTS
-========================================= */
+ */
 
 function renderCart() {
 
@@ -424,9 +419,9 @@ function renderCart() {
 }
 
 
-/* =========================================
+/* 
    8. UPDATE QUANTITY
-========================================= */
+ */
 
 function updateQuantity(id, change) {
 
@@ -462,9 +457,9 @@ function updateQuantity(id, change) {
 }
 
 
-/* =========================================
+/* 
    9. REMOVE PRODUCT
-========================================= */
+ */
 
 function removeItem(id) {
 
@@ -508,9 +503,9 @@ function updateCartSummary() {
 }
 
 
-/* =========================================
+/* 
    11. CART BUTTON NAVIGATION
-========================================= */
+ */
 
 if (cartButton) {
 
@@ -525,9 +520,9 @@ if (cartButton) {
 }
 
 
-/* =========================================
+/* 
    12. CHECKOUT
-========================================= */
+ */
 
 if (checkoutButton) {
 
@@ -650,9 +645,9 @@ if (contactForm) {
 }
 
 
-/* =========================================
+/* 
    14. FOOD FILTERING, SEARCH AND SORTING
-========================================= */
+ */
 
 const filterButtons = document.querySelectorAll(".filter-btn");
 
@@ -817,7 +812,7 @@ if (menuCount) {
 }
 
 
-/* =========================================
+/* 
    15. CATEGORY BUTTON EVENTS
 ========================================= */
 
